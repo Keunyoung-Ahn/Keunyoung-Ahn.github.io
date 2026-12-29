@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Keunyoung Ahn portfolio</title>
+<meta name="claude:search" content="Portfolio website for an electrical engineering student. The home page shows a drawn purple circuit board, a list of hardware projects with links to a page for each, a skills breakdown and contact details. Styled like a hobbyist PCB with purple solder mask and gold pads, set like a datasheet.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="pad"><div class="wrap">
+  <a class="me" href="index.html">Keunyoung Ahn</a>
+  <a href="#work">Projects</a>
+  <a href="#skills">Skills</a>
+  <a href="#about">About</a>
+  <a href="resume.pdf">Resume</a>
+</div></nav>
+
+<style>
+.hero{background:var(--mask);color:var(--silk);padding-block:clamp(40px,6vw,84px)}
+.hero .wrap{display:grid;gap:40px;align-items:center;grid-template-columns:minmax(0,1fr)}
+@media(min-width:900px){.hero .wrap{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr)}}
+.hero h1{color:#fff}
+.hero p{color:#e3dbef;font-size:clamp(18px,1.8vw,20px)}
+.hero .open{font-family:Archivo,Arial,sans-serif;font-size:15px;color:#fff;display:inline-flex;gap:10px;align-items:center;margin:4px 0 22px}
+.hero .open i{width:10px;height:10px;border-radius:50%;background:var(--gold);display:inline-block}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btns a{font-family:Archivo,Arial,sans-serif;font-weight:600;min-height:46px;display:inline-flex;align-items:center;padding:0 20px;text-decoration:none;border:2px solid var(--gold)}
+.btns a.pri{background:var(--gold);color:#1d1205}
+.btns a.sec{color:#fff}
+.btns a:hover{filter:brightness(1.08)}
+.hero svg{width:100%;height:auto;display:block}
+</style>
+<header class="hero pad"><div class="wrap">
+  <div>
+    <h1>Keunyoung Ahn</h1>
+    <p>Electrical engineering student at the University of Pennsylvania. I design circuit boards, power systems, and analog hardware, and I spend most of my free time building them.</p>
+    <p class="open"><i></i>Looking for Summer 2027 hardware engineering internships</p>
+    <div class="btns">
+      <a class="pri" href="resume.pdf">Download resume</a>
+      <a class="sec" href="mailto:keunold@engineering.upenn.edu">Email me</a>
+    </div>
+  </div>
+  <svg viewBox="0 0 560 360" role="img" aria-label="Top view of a purple circuit board with gold pads, a CM5 module, USB-C and camera connectors, and an eFuse, labelled in white silkscreen">
+    <rect x="14" y="18" width="532" height="326" rx="10" fill="#2a0f4f"/>
+    <rect x="8" y="10" width="532" height="326" rx="10" fill="#5a2c96"/>
+    <g fill="none" stroke="#c9a3ff" stroke-opacity=".55" stroke-width="2.5" stroke-linecap="round">
+      <path d="M118 96 H184"/><path d="M118 112 H170 V150 H184"/><path d="M380 120 H430 V80 H470"/><path d="M380 160 H452 V196"/>
+      <path d="M270 256 V292 H330"/><path d="M300 256 V280 H420 V266"/><path d="M226 256 V300"/><path d="M380 210 H410"/>
+      <path d="M96 210 H150 V230 H184"/><path d="M96 232 H140 V246 H184"/>
+    </g>
+    <g fill="#d4a82a">
+      <circle cx="38" cy="40" r="12"/><circle cx="510" cy="40" r="12"/><circle cx="38" cy="306" r="12"/><circle cx="510" cy="306" r="12"/>
+      <rect x="452" y="196" width="14" height="10"/><rect x="420" y="266" width="10" height="14"/><rect x="226" y="300" width="10" height="10"/>
+    </g>
+    <g fill="#5a2c96"><circle cx="38" cy="40" r="6"/><circle cx="510" cy="40" r="6"/><circle cx="38" cy="306" r="6"/><circle cx="510" cy="306" r="6"/></g>
+    <rect x="184" y="70" width="196" height="186" rx="4" fill="#1a1820"/>
+    <rect x="196" y="82" width="172" height="162" rx="2" fill="#24222c"/>
+    <rect x="236" y="120" width="70" height="70" rx="3" fill="#33303c"/>
+    <rect x="320" y="200" width="36" height="26" rx="2" fill="#33303c"/>
+    <g fill="#d4a82a"><rect x="204" y="236" width="6" height="12"/><rect x="216" y="236" width="6" height="12"/><rect x="228" y="236" width="6" height="12"/><rect x="240" y="236" width="6" height="12"/><rect x="252" y="236" width="6" height="12"/><rect x="264" y="236" width="6" height="12"/><rect x="276" y="236" width="6" height="12"/><rect x="288" y="236" width="6" height="12"/></g>
+    <rect x="58" y="80" width="60" height="44" rx="3" fill="#b9bcc6"/><rect x="66" y="92" width="44" height="20" rx="8" fill="#6e7280"/>
+    <rect x="470" y="60" width="50" height="60" rx="3" fill="#ece6d6"/><rect x="478" y="70" width="34" height="40" fill="#cfc6ad"/>
+    <rect x="64" y="196" width="32" height="50" rx="2" fill="#1a1820"/>
+    <g fill="#d4a82a"><rect x="70" y="202" width="20" height="6"/><rect x="70" y="214" width="20" height="6"/><rect x="70" y="226" width="20" height="6"/><rect x="70" y="238" width="20" height="4"/></g>
+    <rect x="410" y="200" width="42" height="22" rx="2" fill="#1a1820"/>
+    <rect x="330" y="282" width="52" height="34" rx="2" fill="#1a1820"/>
+    <g fill="#f6f3fb" font-family="Archivo,Arial,sans-serif" font-size="13" font-weight="600">
+      <text x="282" y="64" text-anchor="middle">U1  CM5</text>
+      <text x="88" y="142" text-anchor="middle">J1 USB-C</text>
+      <text x="495" y="138" text-anchor="middle">J2 CSI</text>
+      <text x="80" y="266" text-anchor="middle">J3 UART</text>
+      <text x="431" y="242" text-anchor="middle">F1 eFuse</text>
+      <text x="356" y="334" text-anchor="middle">U4 3V3</text>
+      <text x="62" y="330">PennAiR carrier, rev A</text>
+    </g>
+  </svg>
+</div></header>
+
+<style>
+#work{padding-block:clamp(44px,6vw,80px)}
+.lead{display:grid;gap:28px;align-items:center;grid-template-columns:minmax(0,1fr);padding-bottom:40px;border-bottom:1.5px solid var(--ink)}
+@media(min-width:860px){.lead{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}}
+.lead .ph{aspect-ratio:16/10}
+.rows{display:grid;grid-template-columns:minmax(0,1fr)}
+@media(min-width:760px){.rows{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px}}
+.row{display:grid;grid-template-columns:120px minmax(0,1fr);gap:18px;padding:26px 0;border-bottom:1px solid var(--rule)}
+.row .ph{aspect-ratio:1;font-size:12px;padding:8px}
+.kind{font-family:Archivo,Arial,sans-serif;font-size:14px;color:var(--mute);margin:0 0 6px}
+.used{font-family:Archivo,Arial,sans-serif;font-size:14px;color:var(--mute);margin:8px 0 10px}
+.row p,.lead p{margin-bottom:.4em}
+.read{font-family:Archivo,Arial,sans-serif;font-weight:600;font-size:15px}
+</style>
+<main id="work" class="pad"><div class="wrap">
+  <h2>Projects</h2>
+  <article class="lead">
+    <div class="ph">Photo: images/cm5-schematic.png</div>
+    <div>
+      <p class="kind">Penn Aerial Robotics, current</p>
+      <h3 style="font-size:clamp(22px,2.4vw,28px)">Raspberry Pi CM5 carrier board</h3>
+      <p>I lead the design of the custom board that turns a Raspberry Pi CM5 into the main computer for our autonomous competition quadcopters, including a two-eFuse power input that switches between battery and USB-C.</p>
+      <p class="used">Altium, 4-layer layout, power protection, high-speed interfaces</p>
+      <a class="read" href="projects/cm5-carrier.html">Read the write-up</a>
+    </div>
+  </article>
+  <div class="rows" id="rows"></div>
+</div></main>
+
+<style>
+#skills{background:var(--tint);padding-block:clamp(44px,6vw,80px)}
+.sk{display:grid;grid-template-columns:minmax(0,1fr);margin-top:12px;border-top:1.5px solid var(--ink)}
+@media(min-width:760px){.sk{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px}}
+.sk div{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:12px;padding:14px 0;border-bottom:1px solid var(--rule)}
+.sk dt{font-family:Archivo,Arial,sans-serif;font-weight:600}
+.sk dd{margin:0}
+</style>
+<section id="skills" class="pad"><div class="wrap">
+  <h2>What I work with</h2>
+  <dl class="sk">
+    <div><dt>Board design</dt><dd>Altium Designer, hierarchical schematics, 4-layer PCB layout, part selection from datasheets</dd></div>
+    <div><dt>Power</dt><dd>eFuse protection, power multiplexing, buck regulators, power budgeting for battery systems</dd></div>
+    <div><dt>Analog</dt><dd>Oscillators, filters, VCAs and envelope generators, breadboard prototyping</dd></div>
+    <div><dt>Hands-on</dt><dd>Board bring-up, soldering and microsoldering, rework, debugging with a multimeter and oscilloscope</dd></div>
+    <div><dt>Embedded</dt><dd>C++, Python, Arduino, ESP32-S3, Raspberry Pi, stepper motor control</dd></div>
+    <div><dt>Mechanical</dt><dd>SolidWorks, Onshape, 3D-printed enclosures</dd></div>
+  </dl>
+</div></section>
+
+<style>
+#about{padding-block:clamp(44px,6vw,80px)}
+#about .wrap{display:grid;gap:32px;grid-template-columns:minmax(0,1fr)}
+@media(min-width:860px){#about .wrap{grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)}}
+.contact{font-family:Archivo,Arial,sans-serif;font-size:16px;line-height:2}
+.contact a{font-weight:600}
+</style>
+<section id="about" class="pad"><div class="wrap">
+  <div>
+    <h2>About</h2>
+    <p>I grew up in Queens taking electronics apart to see how they worked, and that turned into designing my own. At Penn I'm studying Electrical Engineering with a focus on mixed-signal and RF circuits, and most of my time outside class goes into Penn Aerial Robotics and my own builds.</p>
+    <p>Away from the bench, I play basketball and bike around New York and Philadelphia.</p>
+  </div>
+  <div class="contact">
+    <h3>Get in touch</h3>
+    Email: <a href="mailto:keunold@engineering.upenn.edu">keunold@engineering.upenn.edu</a><br>
+    LinkedIn: <a href="https://www.linkedin.com/">your profile</a><br>
+    Resume: <a href="resume.pdf">resume.pdf</a>
+  </div>
+</div></section>
+
+<footer class="pad"><div class="wrap">
+  <span>Keunyoung Ahn, Electrical Engineering, University of Pennsylvania</span>
+  <a href="mailto:keunold@engineering.upenn.edu">keunold@engineering.upenn.edu</a>
+</div></footer>
+
+<script>
+{
+  const rows=[
+    ['projects/analog-synth.html','Personal project, in progress','Analog monophonic synthesizer','A one-octave synth built from discrete analog parts, starting with a transistor VCO.','Analog design, breadboarding','Synth'],
+    ['projects/mini-camera.html','Personal project','Mini digital camera','A pocket-sized camera on a XIAO ESP32S3 Sense, in a case I designed and printed.','ESP32-S3, C++, 3D printing','Camera'],
+    ['projects/basketball-hoop.html','ESE 1110 final project','Moving basketball hoop','A wall-mounted hoop on a two-axis stepper gantry. I led the electrical hardware.','Steppers, Arduino, motor drivers','Hoop'],
+    ['projects/wing-test.html','Penn Aerial Robotics','Fixed-wing flight test','Placing and testing electronics on our Advanced Class aircraft, then reading the flight logs.','Integration, flight log analysis','Aircraft'],
+    ['projects/omi.html','Penn Ignition 2026, track winner','OMI oil-spill pad','A low-cost absorbent pad from plantain-trunk fiber and kapok that won the Energy and Sustainability track.','Pitching, live demo','OMI']
+  ];
+  document.getElementById('rows').innerHTML=rows.map(r=>`<article class="row"><div class="ph">${r[5]}</div><div><p class="kind">${r[1]}</p><h3>${r[2]}</h3><p>${r[3]}</p><p class="used">${r[4]}</p><a class="read" href="${r[0]}">Read the write-up</a></div></article>`).join('');
+}
+</script>
+</body>
+</html>
