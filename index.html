@@ -149,10 +149,10 @@
 {
   const rows=[
     ['projects/analog-synth.html','Personal project, in progress','Analog monophonic synthesizer','A one-octave synth built from discrete analog parts, starting with a transistor VCO.','Analog design, breadboarding','images/synth-examp.png'],
-    ['projects/mini-camera.html','Personal project','Mini digital camera','A pocket-sized camera on a XIAO ESP32S3 Sense, in a case I designed and printed.','ESP32-S3, C++, 3D printing','images/camera-finished.png'],
-    ['projects/basketball-hoop.html','ESE 1110 final project','Moving basketball hoop','A wall-mounted hoop on a two-axis stepper gantry. I led the electrical hardware.','Steppers, Arduino, motor drivers','images/hoop-full.png'],
-    ['projects/wing-test.html','Penn Aerial Robotics','Fixed-wing flight test','Placing and testing electronics on our Advanced Class aircraft, then reading the flight logs.','Integration, flight log analysis','images/wing-test.png'],
-    ['projects/omi.html','Penn Ignition 2026, track winner','OMI oil-spill pad','A low-cost absorbent pad from plantain-trunk fiber and kapok that won the Energy and Sustainability track.','Pitching, live demo','images/omi-win.png']
+    ['projects/mini-camera.html','Personal project','Mini digital camera','A pocket-sized camera on a XIAO ESP32S3 Sense, in a case I designed and printed.','ESP32-S3, C++, 3D printing','images/camera-finished.jpg'],
+    ['projects/basketball-hoop.html','ESE 1110 final project','Moving basketball hoop','A wall-mounted hoop on a two-axis stepper gantry. I led the electrical hardware.','Steppers, Arduino, motor drivers','images/hoop-full.jpg'],
+    ['projects/wing-test.html','Penn Aerial Robotics','Fixed-wing flight test','Placing and testing electronics on our Advanced Class aircraft, then reading the flight logs.','Integration, flight log analysis','images/wing-test.jpg'],
+    ['projects/omi.html','Penn Ignition 2026, track winner','OMI oil-spill pad','A low-cost absorbent pad from plantain-trunk fiber and kapok that won the Energy and Sustainability track.','Pitching, live demo','images/omi-win.jpg']
   ];
   document.getElementById('rows').innerHTML=rows.map(r=>`<article class="row">${r[5].includes('/')?`<img class="thumb" src="${r[5]}" alt="${r[2]}">`:`<div class="ph">${r[5]}</div>`}<div><p class="kind">${r[1]}</p><h3>${r[2]}</h3><p>${r[3]}</p><p class="used">${r[4]}</p><a class="read" href="${r[0]}">Read the write-up</a></div></article>`).join('');
 }
