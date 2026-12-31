@@ -37,7 +37,6 @@
   <div>
     <h1>Keunyoung Ahn</h1>
     <p>Electrical engineering student at the University of Pennsylvania. I design circuit boards, power systems, and analog hardware, and I spend most of my free time building them.</p>
-    <p class="open"><i></i>Looking for Summer 2027 hardware engineering internships</p>
     <div class="btns">
       <a class="pri" href="Keunyoung's Resume.pdf">Download resume</a>
       <a class="sec" href="mailto:keunold@engineering.upenn.edu">Email me</a>
@@ -79,6 +78,7 @@
 @media(min-width:760px){.rows{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:48px}}
 .row{display:grid;grid-template-columns:120px minmax(0,1fr);gap:18px;padding:26px 0;border-bottom:1px solid var(--rule)}
 .row .ph{aspect-ratio:1;font-size:12px;padding:8px}
+.row .thumb{width:120px;height:120px;object-fit:cover}
 .kind{font-family:Archivo,Arial,sans-serif;font-size:14px;color:var(--mute);margin:0 0 6px}
 .used{font-family:Archivo,Arial,sans-serif;font-size:14px;color:var(--mute);margin:8px 0 10px}
 .row p,.lead p{margin-bottom:.4em}
@@ -87,7 +87,7 @@
 <main id="work" class="pad"><div class="wrap">
   <h2>Projects</h2>
   <article class="lead">
-    <img src="../images/pennair-iarc.png">
+    <img src="images/pennair-iarc.png">
     <div>
       <p class="kind">Penn Aerial Robotics, current</p>
       <h3 style="font-size:clamp(22px,2.4vw,28px)">Raspberry Pi CM5 carrier board</h3>
@@ -148,13 +148,13 @@
 <script>
 {
   const rows=[
-    ['projects/analog-synth.html','Personal project, in progress','Analog monophonic synthesizer','A one-octave synth built from discrete analog parts, starting with a transistor VCO.','Analog design, breadboarding','Synth'],
-    ['projects/mini-camera.html','Personal project','Mini digital camera','A pocket-sized camera on a XIAO ESP32S3 Sense, in a case I designed and printed.','ESP32-S3, C++, 3D printing','Camera'],
-    ['projects/basketball-hoop.html','ESE 1110 final project','Moving basketball hoop','A wall-mounted hoop on a two-axis stepper gantry. I led the electrical hardware.','Steppers, Arduino, motor drivers','Hoop'],
-    ['projects/wing-test.html','Penn Aerial Robotics','Fixed-wing flight test','Placing and testing electronics on our Advanced Class aircraft, then reading the flight logs.','Integration, flight log analysis','Aircraft'],
-    ['projects/omi.html','Penn Ignition 2026, track winner','OMI oil-spill pad','A low-cost absorbent pad from plantain-trunk fiber and kapok that won the Energy and Sustainability track.','Pitching, live demo','OMI']
+    ['projects/analog-synth.html','Personal project, in progress','Analog monophonic synthesizer','A one-octave synth built from discrete analog parts, starting with a transistor VCO.','Analog design, breadboarding','images/synth-examp.png'],
+    ['projects/mini-camera.html','Personal project','Mini digital camera','A pocket-sized camera on a XIAO ESP32S3 Sense, in a case I designed and printed.','ESP32-S3, C++, 3D printing','images/camera-finished.png'],
+    ['projects/basketball-hoop.html','ESE 1110 final project','Moving basketball hoop','A wall-mounted hoop on a two-axis stepper gantry. I led the electrical hardware.','Steppers, Arduino, motor drivers','images/hoop-full.png'],
+    ['projects/wing-test.html','Penn Aerial Robotics','Fixed-wing flight test','Placing and testing electronics on our Advanced Class aircraft, then reading the flight logs.','Integration, flight log analysis','images/wing-test.png'],
+    ['projects/omi.html','Penn Ignition 2026, track winner','OMI oil-spill pad','A low-cost absorbent pad from plantain-trunk fiber and kapok that won the Energy and Sustainability track.','Pitching, live demo','images/omi-win.png']
   ];
-  document.getElementById('rows').innerHTML=rows.map(r=>`<article class="row"><div class="ph">${r[5]}</div><div><p class="kind">${r[1]}</p><h3>${r[2]}</h3><p>${r[3]}</p><p class="used">${r[4]}</p><a class="read" href="${r[0]}">Read the write-up</a></div></article>`).join('');
+  document.getElementById('rows').innerHTML=rows.map(r=>`<article class="row">${r[5].includes('/')?`<img class="thumb" src="${r[5]}" alt="${r[2]}">`:`<div class="ph">${r[5]}</div>`}<div><p class="kind">${r[1]}</p><h3>${r[2]}</h3><p>${r[3]}</p><p class="used">${r[4]}</p><a class="read" href="${r[0]}">Read the write-up</a></div></article>`).join('');
 }
 </script>
 </body>
